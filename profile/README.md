@@ -11,11 +11,11 @@
 | Surface | Install / Entry Point | Links |
 | --- | --- | --- |
 | **REST & Bulk Traffic API** | Free 100 cr/mo · Pro $12/mo or $99/yr · Bulk packs $10/8K–$350/1M | [API Docs](https://vaneform.com/docs/api) · [Bulk API](https://vaneform.com/bulk-api) · [OpenAPI 3.1](https://vaneform.com/api/v1/openapi.json) |
-| **Python SDK** | \`pip install vaneform\` | [vaneform/vaneform-python](https://github.com/vaneform/vaneform-python) · [PyPI](https://pypi.org/project/vaneform/) |
-| **TypeScript / JS SDK** | \`npm install vaneform\` | [vaneform/vaneform-js](https://github.com/vaneform/vaneform-js) · [npm](https://www.npmjs.com/package/vaneform) |
-| **MCP Server & Agent Skill** | \`npx -y vaneform-mcp\` · Streamable HTTP \`https://vaneform.com/mcp\` | [vaneform/vaneform-mcp](https://github.com/vaneform/vaneform-mcp) · [npm](https://www.npmjs.com/package/vaneform-mcp) · [SKILL.md](https://vaneform.com/skill.md) |
-| **n8n Community Node** | \`n8n-nodes-vaneform\` (+ workflow templates) | [vaneform/n8n-nodes-vaneform](https://github.com/vaneform/n8n-nodes-vaneform) · [npm](https://www.npmjs.com/package/n8n-nodes-vaneform) |
-| **Dify Plugin** | \`vaneform/vaneform\` | [vaneform/dify-plugin-vaneform](https://github.com/vaneform/dify-plugin-vaneform) |
+| **Python SDK** | `pip install vaneform` | [vaneform/vaneform-python](https://github.com/vaneform/vaneform-python) · [PyPI](https://pypi.org/project/vaneform/) |
+| **TypeScript / JS SDK** | `npm install vaneform` | [vaneform/vaneform-js](https://github.com/vaneform/vaneform-js) · [npm](https://www.npmjs.com/package/vaneform) |
+| **MCP Server & Agent Skill** | `npx -y vaneform-mcp` · Streamable HTTP `https://vaneform.com/mcp` | [vaneform/vaneform-mcp](https://github.com/vaneform/vaneform-mcp) · [npm](https://www.npmjs.com/package/vaneform-mcp) · [SKILL.md](https://vaneform.com/skill.md) |
+| **n8n Community Node** | `n8n-nodes-vaneform` (+ workflow templates) | [vaneform/n8n-nodes-vaneform](https://github.com/vaneform/n8n-nodes-vaneform) · [npm](https://www.npmjs.com/package/n8n-nodes-vaneform) |
+| **Dify Plugin** | `vaneform/vaneform` | [vaneform/dify-plugin-vaneform](https://github.com/vaneform/dify-plugin-vaneform) |
 | **Apify Store Actor** | Pay-per-event bulk checker ($1.50/1K domains) | [vaneform/apify-bulk-traffic-checker](https://github.com/vaneform/apify-bulk-traffic-checker) · [Apify Store](https://apify.com/jqzdev/vaneform-bulk-traffic-checker) |
 | **API Hubs** | RapidAPI & Postman Public API Network | [RapidAPI](https://rapidapi.com/qizhengjiang/api/vaneform-website-traffic-domain-analytics) · [Postman](https://www.postman.com/jqzcore-6038438/vaneform-api/overview) |
 
